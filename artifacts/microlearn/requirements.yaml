@@ -1,0 +1,21 @@
+packages:
+  "framer-motion": "For fluid, TikTok-style page transitions, swipe animations, and gamification micro-interactions"
+  "uuid": "To generate unique local user session IDs"
+  "@types/uuid": "Types for uuid"
+  "canvas-confetti": "For celebration effects upon leveling up or completing a streak"
+  "@types/canvas-confetti": "Types for canvas-confetti"
+  "clsx": "For conditional class name merging"
+  "tailwind-merge": "For merging tailwind classes safely"
+  "lucide-react": "Beautiful icons for the UI"
+
+images:
+  - path: "artifacts/microlearn/public/images/dark-mesh.png"
+    description: "Dark, moody, energetic abstract gradient mesh background in deep black, cyan, and magenta"
+    aspect_ratio: "9:16"
+  - path: "artifacts/microlearn/public/images/level-up.png"
+    description: "3D rendered glowing trophy or star icon with neon accents on a transparent background"
+    aspect_ratio: "1:1"
+
+notes:
+  - "The app relies heavily on mobile-first design and 100dvh viewport heights for the feed."
+  - "User state (ID, username, level) is initially stored in localStorage to simulate seamless mobile app onboarding."

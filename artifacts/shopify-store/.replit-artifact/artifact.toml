@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Shopify Store"
+version = "1.0.0"
+id = "artifacts/shopify-store"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20856
+
+[services.development]
+run = "pnpm --filter @workspace/shopify-store run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/shopify-store", "run", "build" ]
+publicDir = "artifacts/shopify-store/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20856"
+BASE_PATH = "/"

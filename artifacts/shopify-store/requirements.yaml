@@ -1,0 +1,18 @@
+packages:
+  "framer-motion": "For page transitions and micro-interactions"
+  "uuid": "For generating unique guest cart session IDs"
+  "@types/uuid": "Types for uuid package"
+  "react-hook-form": "For robust checkout and admin forms"
+  "@hookform/resolvers": "For Zod schema validation in forms"
+
+images:
+  - path: "artifacts/shopify-store/public/images/hero-bg.png"
+    description: "A highly premium, minimal e-commerce hero background. Soft neutral tones, elegant abstract architectural shapes, soft natural lighting, extremely clean and high-end aesthetic."
+    aspect_ratio: "16:9"
+  - path: "artifacts/shopify-store/public/images/empty-cart.png"
+    description: "A beautiful, minimalist 3D illustration of an empty shopping tote or box sitting on a pristine studio backdrop. Soft lighting, neutral off-white colors, premium aesthetic."
+    aspect_ratio: "1:1"
+
+notes:
+  - Using uuid for generating anonymous session IDs to manage the cart state without requiring login.
+  - All React Query hooks are imported from the generated API client.

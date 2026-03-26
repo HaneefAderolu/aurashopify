@@ -48,6 +48,23 @@ Every package extends `tsconfig.base.json` which sets `composite: true`. The roo
 - `pnpm run build` — runs `typecheck` first, then recursively runs `build` in all packages that define it
 - `pnpm run typecheck` — runs `tsc --build --emitDeclarationOnly` using project references
 
+## Artifacts
+
+### `artifacts/shopify-store` (`@workspace/shopify-store`)
+
+Shopify-style e-commerce storefront built with React + Vite.
+
+Pages: Home, Shop (with filters), Product Detail, Cart, Checkout, Order Confirmation, Admin
+- Cart persisted via sessionId in localStorage
+- Uses React Query hooks generated from OpenAPI
+- Product images sourced from Unsplash
+
+### Seed
+
+Run `pnpm --filter @workspace/scripts run seed` to populate the database with 12 sample products.
+
+---
+
 ## Packages
 
 ### `artifacts/api-server` (`@workspace/api-server`)

@@ -26,13 +26,13 @@ export default function Home() {
         
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <span className="inline-block py-1 px-3 rounded-full bg-background/50 backdrop-blur-md border border-white/20 text-sm font-medium mb-6 animate-in fade-in slide-in-from-bottom-4 duration-700">
-            New Collection Arrived
+            New Season. New Style.
           </span>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-display font-bold tracking-tighter text-foreground mb-6 max-w-4xl mx-auto leading-tight animate-in fade-in slide-in-from-bottom-6 duration-1000 delay-150 fill-mode-both">
-            Elevate your everyday.
+            Dress with intention.
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 animate-in fade-in slide-in-from-bottom-6 duration-1000 delay-300 fill-mode-both">
-            Discover our curated collection of premium essentials. Minimalist design meets uncompromising quality.
+            Premium shirts, trousers, and shoes — curated for the modern wardrobe. Quality that lasts, style that endures.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-in fade-in slide-in-from-bottom-6 duration-1000 delay-500 fill-mode-both">
             <Link href="/shop">
@@ -40,9 +40,9 @@ export default function Home() {
                 Shop the Collection
               </Button>
             </Link>
-            <Link href="/shop?category=accessories">
+            <Link href="/shop?category=shoes">
               <Button variant="outline" size="lg" className="h-14 px-8 text-base rounded-full bg-background/50 backdrop-blur-sm border-border hover:bg-background/80">
-                Explore Accessories
+                Explore Shoes
               </Button>
             </Link>
           </div>
@@ -57,22 +57,22 @@ export default function Home() {
               <div className="w-12 h-12 bg-primary/5 text-primary rounded-2xl flex items-center justify-center mb-4">
                 <Star className="w-6 h-6" />
               </div>
-              <h3 className="font-bold text-lg mb-2">Premium Quality</h3>
-              <p className="text-muted-foreground text-sm">Sourced from the finest materials to ensure exceptional durability and feel.</p>
+              <h3 className="font-bold text-lg mb-2">Premium Fabrics</h3>
+              <p className="text-muted-foreground text-sm">Every garment crafted from carefully selected materials — cotton, linen, suede, and fine wool blends.</p>
             </div>
             <div className="flex flex-col items-center p-6">
               <div className="w-12 h-12 bg-primary/5 text-primary rounded-2xl flex items-center justify-center mb-4">
                 <Shield className="w-6 h-6" />
               </div>
-              <h3 className="font-bold text-lg mb-2">Sustainable</h3>
-              <p className="text-muted-foreground text-sm">Ethically produced with respect for our planet and the people who make them.</p>
+              <h3 className="font-bold text-lg mb-2">Easy Returns</h3>
+              <p className="text-muted-foreground text-sm">Not the right fit? Return any item within 30 days — no questions asked, free of charge.</p>
             </div>
             <div className="flex flex-col items-center p-6">
               <div className="w-12 h-12 bg-primary/5 text-primary rounded-2xl flex items-center justify-center mb-4">
                 <Zap className="w-6 h-6" />
               </div>
               <h3 className="font-bold text-lg mb-2">Fast Shipping</h3>
-              <p className="text-muted-foreground text-sm">Complimentary express shipping on all orders over $150 worldwide.</p>
+              <p className="text-muted-foreground text-sm">Complimentary express shipping on all orders over $100. Delivered in 2–4 business days worldwide.</p>
             </div>
           </div>
         </div>
